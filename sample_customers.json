@@ -1,0 +1,46 @@
+[
+  {
+    "customer_id": "CUST1001",
+    "name": "Anita Sharma",
+    "segment": "MSME Owner",
+    "transaction_signal": {
+      "avg_monthly_credit": 620000,
+      "avg_monthly_debit": 540000,
+      "salary_credit_detected": false,
+      "high_value_txn_count_90d": 5
+    },
+    "upi_signal": {
+      "monthly_upi_txn_count": 310,
+      "monthly_upi_volume": 480000,
+      "merchant_payment_ratio": 0.72
+    },
+    "msme_signal": {
+      "is_registered_msme": true,
+      "udyam_category": "Small",
+      "gst_turnover_band": "5-10 Cr",
+      "working_capital_gap_signal": true
+    }
+  },
+  {
+    "customer_id": "CUST1002",
+    "name": "Rohit Verma",
+    "segment": "Salaried",
+    "transaction_signal": {
+      "avg_monthly_credit": 95000,
+      "avg_monthly_debit": 48000,
+      "salary_credit_detected": true,
+      "high_value_txn_count_90d": 1
+    },
+    "upi_signal": {
+      "monthly_upi_txn_count": 62,
+      "monthly_upi_volume": 35000,
+      "merchant_payment_ratio": 0.1
+    },
+    "msme_signal": {
+      "is_registered_msme": false,
+      "udyam_category": null,
+      "gst_turnover_band": null,
+      "working_capital_gap_signal": false
+    }
+  }
+]
